@@ -1,1 +1,1 @@
-#Welcome to the Mizuki wiki!
+##Welcome to the Mizuki wiki!
